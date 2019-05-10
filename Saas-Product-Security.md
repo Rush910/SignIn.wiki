@@ -40,3 +40,12 @@ Components, such as libraries, frameworks, and other software modules, almost al
 
 Web applications frequently redirect and forward users to other pages and websites, and use untrusted data to determine the destination pages. Without proper validation, attackers can redirect victims to phishing or malware sites, or use forwards to access unauthorized pages.
 
+application security scanners :- https://www.owasp.org/index.php/Phoenix/Tools
+
+If you are customer of SaaS application, you can consider asking the vendor for a vulnerability report against these top 10 risks. This report should ideally from an independent, third party security auditor
+
+The cloud provider might, additionally, replicate the data at multiple locations across countries for the purposes of maintaining high availability.
+
+Securing SaaS Applications: A Cloud Security Perspective for Application Providers :- http://www.infosectoday.com/Articles/Securing_SaaS_Applications.htm
+
+What Are The Best Practices For Securing Your SaaS Application On The Cloud? :- https://medium.com/swlh/what-are-the-best-practices-for-securing-your-saas-application-on-the-cloud-1e3323060291
